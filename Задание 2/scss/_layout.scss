@@ -1,4 +1,4 @@
-body > header {
+body>header {
   position: fixed;
   top: 0;
   bottom: 0;
@@ -10,7 +10,7 @@ body > header {
 }
 
 main,
-body > footer {
+body>footer {
   max-width: rem(860);
   margin-left: $side-width;
   padding-left: rem(48);
@@ -22,7 +22,7 @@ main {
   padding-bottom: rem(24);
 }
 
-main > nav ol {
+main>nav ol {
   display: flex;
   margin: 0 0 rem(20);
   padding: 0;
@@ -31,7 +31,7 @@ main > nav ol {
   font-size: rem(14);
 }
 
-body > footer {
+body>footer {
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;

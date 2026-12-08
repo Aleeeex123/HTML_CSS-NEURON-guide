@@ -1,4 +1,4 @@
-body > header > p {
+body>header>p {
   margin: 0;
   padding: rem(18) rem(20);
   background: $accent;
@@ -11,14 +11,14 @@ body > header > p {
   }
 }
 
-body > header nav > p {
+body>header nav>p {
   margin: 0;
   padding: 0 rem(20) rem(4);
   color: $side-label;
   @include label-style(true);
 }
 
-body > header nav {
+body>header nav {
   padding: rem(12) 0;
 
   ul {
@@ -47,18 +47,18 @@ body > header nav {
   }
 }
 
-body > header nav > ul > li > a {
+body>header nav>ul>li>a {
   font-weight: 600;
 }
 
 // Хлебные крошки
-main > nav li + li::before {
+main>nav li+li::before {
   content: "/";
   margin: 0 rem(8);
 }
 
-h2 > a,
-h3 > a {
+h2>a,
+h3>a {
   margin-left: rem(8);
   color: $accent;
   text-decoration: none;
@@ -66,10 +66,10 @@ h3 > a {
   transition: opacity 0.2s;
 }
 
-h2:hover > a,
-h3:hover > a,
-h2 > a:focus,
-h3 > a:focus {
+h2:hover>a,
+h3:hover>a,
+h2>a:focus,
+h3>a:focus {
   opacity: 1;
 }
 
@@ -91,7 +91,7 @@ aside {
   }
 }
 
-aside > p:first-child {
+aside>p:first-child {
   @include label-style(true);
   margin-bottom: rem(4);
 }
@@ -101,7 +101,7 @@ aside > p:first-child {
     background: rgba($color, 0.12);
     border-color: $color;
 
-    > p:first-child {
+    >p:first-child {
       color: $color;
     }
   }
@@ -141,7 +141,7 @@ summary {
   }
 }
 
-details[open] > summary {
+details[open]>summary {
   border-bottom: 1px solid $line;
 }
 
@@ -151,17 +151,17 @@ details p {
 }
 
 // Вкладки с результатами: до финальной работы переключать нечем
-#result > div > input,
-#result > div > label {
+#result>div>input,
+#result>div>label {
   display: none;
 }
 
-#result > div > div > figure {
+#result>div>div>figure {
   margin: 0 0 rem(12);
 }
 
 // Кнопка
-#parameters > div > a {
+#parameters>div>a {
   display: inline-block;
   padding: rem(8) rem(18);
   background: $accent;
@@ -177,17 +177,17 @@ details p {
 }
 
 // Окно справки и таблица
-#parameters > div {
+#parameters>div {
   @extend %box;
   padding: rem(20);
   background: $page;
 }
 
-#parameters > a {
+#parameters>a {
   display: none;
 }
 
-#parameters > div > div {
+#parameters>div>div {
   margin-bottom: rem(16);
   overflow-x: auto;
 }
@@ -222,4 +222,3 @@ th[scope="col"] {
 tbody tr:nth-child(even) {
   background: rgba(0, 0, 0, 0.02);
 }
-

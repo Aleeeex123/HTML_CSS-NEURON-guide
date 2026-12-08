@@ -86,7 +86,7 @@ pre {
   line-height: 1.5;
 }
 
-:not(pre) > code {
+:not(pre)>code {
   padding: 0 rem(5);
   background: $code-bg;
   border: 1px solid $line;

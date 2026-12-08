@@ -81,19 +81,15 @@
 
                 <h3 id="step-1">Шаг 1. Импорт <a href="#step-1" aria-label="Ссылка на шаг">#</a></h3>
                 <!-- pre+code: блок кода сохраняет пробелы и переносы строк, code помечает текст как программный -->
-                <pre><code>
-                    #Linux/MacOS: pip install neuron
-                    #Windows: https://www.neuronsimulator.org/en/latest/index.html
-                    from neuron import h, gui #h - доступ к объектам и функциям NEURON, gui - позволяет использовать gui NEURON
-                    h.load_file("stdrun.hoc") # finitialize, continuerun, run. Подробности далее
-                </code></pre>
+                <pre><code>#Linux/MacOS: pip install neuron
+#Windows: https://www.neuronsimulator.org/en/latest/index.html
+from neuron import h, gui #h - доступ к объектам и функциям NEURON, gui - позволяет использовать gui NEURON
+h.load_file("stdrun.hoc") # finitialize, continuerun, run. Подробности далее</code></pre>
 
                 <h3 id="step-2">Шаг 2. Сома <a href="#step-2" aria-label="Ссылка на шаг">#</a></h3>
-                <pre><code>
-                    soma = h.Section(name="soma")
-                    soma.L = soma.diam = 20 #мкм
-                    soma.insert("hh") #Ходжкин-Хаксли
-                </code></pre>
+                <pre><code>soma = h.Section(name="soma")
+soma.L = soma.diam = 20 #мкм
+soma.insert("hh") #Ходжкин-Хаксли</code></pre>
 
                 <aside>
                     <p>Важно</p>
@@ -112,27 +108,22 @@
 
                 <h3 id="step-3">Шаг 3. Стимул <a href="#step-3" aria-label="Ссылка на шаг">#</a></h3>
                 <pre><code>stim = h.IClamp(soma(0.5)) #стимул в центре сомы
-                    stim.delay = 5 #мс
-                    stim.dur = 1 #мс
-                    stim.amp = 0.1 #нА
-                </code></pre>
+stim.delay = 5 #мс
+stim.dur = 1 #мс
+stim.amp = 0.1 #нА</code></pre>
 
                 <h3 id="step-4">Шаг 4. Регистрация <a href="#step-4" aria-label="Ссылка на шаг">#</a></h3>
-                <pre><code>
-                    v = h.Vector().record(soma(0.5)._ref_v)
-                    t = h.Vector().record(h._ref_t)
-                </code></pre>
+                <pre><code>v = h.Vector().record(soma(0.5)._ref_v)
+t = h.Vector().record(h._ref_t)</code></pre>
 
                 <h3 id="step-5">Шаг 5. Инициализация и графическая репрезентация <a href="#step-5"
                         aria-label="Ссылка на шаг">#</a></h3>
-                <pre><code>
-                    h.finitialize(-65) #мВ
-                    h.continuerun(40) #мс
-                    g = h.Graph() #окно графика NEURON
-                    v.plot(g, t) #V(t):по оси x время t
-                    g.exec_menu("View = plot") #Подогнать оси под график
-                    input() #держим окно открытым
-                </code></pre>
+                <pre><code>h.finitialize(-65) #мВ
+h.continuerun(40) #мс
+g = h.Graph() #окно графика NEURON
+v.plot(g, t) #V(t):по оси x время t
+g.exec_menu("View = plot") #Подогнать оси под график
+input() #держим окно открытым</code></pre>
 
                 <details>
                     <summary>Смысл finitialize и continuerun</summary>
